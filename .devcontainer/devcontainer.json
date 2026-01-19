@@ -1,0 +1,7 @@
+{
+  "name": "for Developer",
+  "dockerComposeFile": "./compose.yaml",
+  "service": "dev",
+  "workspaceFolder": "${localWorkspaceFolder}",
+  "features": {}
+}

@@ -1,0 +1,24 @@
+services:
+  dev:
+    build:
+      args:
+        DEV_IMAGE_VERSION: "${IMAGE_VERSION}"
+        GOLANG_VERSION: "${GOLANG_VERSION}"
+        DEBIAN_VERSION: "${DEBIAN_VERSION}"
+        GID: "${CONTAINER_GID}"
+        GNAME: "${CONTAINER_GNAME}"
+        UID: "${CONTAINER_UID}"
+        UNAME: "${CONTAINER_UNAME}"
+        DOCKER_GID: "${CONTAINER_DOCKER_GID}"
+      context: "."
+      dockerfile: "./Dockerfile"
+    command:
+      - sleep
+      - infinity
+    image: "compose-dotenv:${IMAGE_VERSION}-go${GOLANG_VERSION}-${DEBIAN_VERSION}-${CONTAINER_UNAME}"
+    pull_policy: never
+    stop_signal: SIGKILL
+    volumes:
+      - "/var/run/docker.sock:/var/run/docker.sock:ro"
+      - "${WORK_ABSOLUTE_DIR}:${WORK_ABSOLUTE_DIR}:rw"
+    working_dir: "${WORK_ABSOLUTE_DIR}"

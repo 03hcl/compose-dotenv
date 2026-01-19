@@ -6,4 +6,6 @@ go.work.sum
 
 .env
 
+compose.override.yaml
+
 /bin/*

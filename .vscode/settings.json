@@ -1,0 +1,47 @@
+{
+  "[go]": {
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "always",
+    },
+    "editor.defaultFormatter": "golang.go",
+    "editor.formatOnSave": true,
+  },
+
+  "cSpell.caseSensitive": false,
+  "cSpell.diagnosticLevel": "Warning",
+  "cSpell.enabled": true,
+  "cSpell.ignorePaths": [
+    "go.{mod,sum}",
+    "/.vscode/extensions.json",
+  ],
+  "cSpell.words": [
+    "dotenv",
+    "fdfind",
+    "GNAME",
+    "goimports",
+    "golangci",
+    "gopls",
+    "gpasswd",
+    "libexec",
+    "localtime",
+    "manpages",
+    "noninteractive",
+    "NOPASSWD",
+    "okude",
+    "staticcheck",
+    "trixie",
+    "zoneinfo",
+  ],
+
+  "go.formatTool": "goimports",
+  "go.lintFlags": [
+    "--fast-only",
+    "--path-mode=abs",
+  ],
+  "go.lintOnSave": "workspace",
+  "go.lintTool": "golangci-lint",
+
+  "gopls": {
+    "staticcheck": true,
+  }
+}
